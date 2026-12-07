@@ -100,7 +100,7 @@ h1 { font-size: clamp(3.1rem, 5.3vw, 4.5rem); line-height: 1.06; letter-spacing:
 .contact-details { border-left: 1px solid #bcd6d5; padding-left: 2.4rem; }
 .email { font-size: 1.05rem; overflow-wrap: anywhere; }
 .contact-details p { margin-block: 1rem; font-size: .94rem; color: #496566; }
-.contact-links { display: flex; flex-wrap: wrap; gap: 1.5rem; font-size: .9rem; }
+.contact-links { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: 1.5rem; font-size: .9rem; }
 .site-footer { display: flex; justify-content: space-between; gap: 1.5rem; padding-block: 1.5rem; font-size: .875rem; color: var(--muted); }
 @media (min-width: 1440px) { .hero { padding-block: 5.5rem; } }
 @media (max-width: 1000px) {
