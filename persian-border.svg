@@ -7,16 +7,16 @@
       <use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(135)"/>
       <use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(225)"/>
       <use href="#petal" transform="rotate(270)"/><use href="#petal" transform="rotate(315)"/>
-      <circle r="2.5" fill="#bd7e96"/>
+      <circle r="2.5" fill="#739f9d"/>
     </g>
   </defs>
-  <g fill="none" stroke="#c58ca2" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke="#88afad" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
     <path d="M0 4H160M0 60H160" opacity=".55"/>
     <path d="M80 9 103 32 80 55 57 32Z"/>
     <path d="M80 14 98 32 80 50 62 32Z" opacity=".45"/>
     <path d="M0 32C15 32 16 15 31 18S45 32 57 32M103 32C115 32 116 49 131 46S145 32 160 32"/>
     <path d="M0 32C15 32 16 49 31 46S45 32 57 32M103 32C115 32 116 15 131 18S145 32 160 32"/>
-    <g fill="#f2dce5">
+    <g fill="#e0eeeb">
       <path d="M21 13C38 11 47 18 49 28 37 26 29 21 21 13Z"/>
       <path d="M21 51C38 53 47 46 49 36 37 38 29 43 21 51Z"/>
       <path d="M139 13C122 11 113 18 111 28 123 26 131 21 139 13Z"/>
@@ -24,6 +24,6 @@
       <use href="#flower" transform="translate(80 32)"/>
       <path d="m0 24 6 8-6 8-6-8Zm160 0 6 8-6 8-6-8Z"/>
     </g>
-    <path d="M38 4l2-2 2 2-2 2ZM76 4l4-3 4 3-4 3ZM118 4l2-2 2 2-2 2ZM38 60l2-2 2 2-2 2ZM76 60l4-3 4 3-4 3ZM118 60l2-2 2 2-2 2Z" fill="#eacbd8"/>
+    <path d="M38 4l2-2 2 2-2 2ZM76 4l4-3 4 3-4 3ZM118 4l2-2 2 2-2 2ZM38 60l2-2 2 2-2 2ZM76 60l4-3 4 3-4 3ZM118 60l2-2 2 2-2 2Z" fill="#cce2de"/>
   </g>
 </svg>
