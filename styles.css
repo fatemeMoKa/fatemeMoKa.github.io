@@ -23,8 +23,8 @@ h1, h2 { font-family: var(--serif); }
 h2 { font-size: clamp(2.15rem, 3.2vw, 2.85rem); line-height: 1.15; letter-spacing: -.035em; }
 h3 { font-size: 1.18rem; line-height: 1.45; font-weight: 600; }
 ::selection { background: #eedce0; }
-.site-header, main { max-width: 1080px; margin-inline: auto; }
-.container { width: min(960px, calc(100% - 6rem)); margin-inline: auto; }
+.site-header, main { max-width: 1200px; margin-inline: auto; }
+.container { width: min(1080px, calc(100% - 6rem)); margin-inline: auto; }
 .skip-link { position: fixed; top: .7rem; left: 1rem; transform: translateY(-180%); padding: .6rem 1rem; background: white; z-index: 20; }
 .skip-link:focus { transform: none; }
 .site-header { background: rgba(255,255,255,.96); }
