@@ -43,7 +43,7 @@ h1 { font-size: clamp(3.1rem, 5.3vw, 4.5rem); line-height: 1.06; letter-spacing:
 .intro { color: var(--muted); line-height: 1.85; max-width: 34rem; }
 .intro a { color: var(--ink); }
 .hero-links { display: flex; flex-wrap: wrap; align-items: center; gap: 1.8rem; margin-top: 1.8rem; }
-.button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: .65rem 1.4rem; border: 1px solid var(--accent); background: var(--accent); color: white; text-decoration: none; font-size: .94rem; border-radius: 4px; transition: background .15s ease; }
+.button { display: inline-flex; align-items: center; gap: .6rem; justify-content: center; min-height: 48px; padding: .65rem 1.4rem; border: 1px solid var(--accent); background: var(--accent); color: white; text-decoration: none; font-size: .94rem; border-radius: 4px; transition: background .15s ease; }
 .button:hover { color: white; background: #1a5559; }
 .text-link { font-size: .94rem; font-weight: 500; text-decoration-color: #9bbfbe; }
 .portrait { margin: 0; padding: 0 0 0 .4rem; }
@@ -93,6 +93,24 @@ h1 { font-size: clamp(3.1rem, 5.3vw, 4.5rem); line-height: 1.06; letter-spacing:
 .cv-entry p:not(.cv-stage) { font-size: .95rem; color: var(--muted); margin-bottom: .35rem; }
 .cv-entry p.institution { color: var(--ink); }
 .research-experience { color: var(--muted); font-size: .95rem; margin: .5rem 0 0 1.6rem; }
+.cv-section { border-top: 1px solid var(--line); }
+.activity-entry { display: grid; grid-template-columns: 125px minmax(0,1fr); gap: 2rem; padding-block: 1.5rem; border-top: 1px solid var(--line); }
+.activity-entry:last-child { padding-bottom: 0; }
+.activity-date { display: flex; flex-direction: column; align-items: flex-start; gap: .55rem; padding-top: .15rem; color: var(--accent); font-size: .875rem; }
+.status-label { border: 1px solid #aacccb; border-radius: 3px; padding: .08rem .45rem; font-size: .75rem; line-height: 1.6; }
+.activity-entry h3 { margin-bottom: .35rem; font-size: 1.08rem; }
+.activity-entry h3 a { text-decoration: none; }
+.activity-entry h3 a:hover { text-decoration: underline; }
+.activity-entry p { color: var(--muted); font-size: .94rem; margin-bottom: .3rem; }
+.activity-entry p:last-child { margin-bottom: 0; }
+.activity-entry .activity-detail { color: #405354; }
+.teaching-section { background: var(--soft); }
+.service-section { margin-top: 3.5rem; }
+.service-section > h3 { font-family: var(--serif); font-size: 1.8rem; font-weight: 400; margin-bottom: 1.3rem; }
+.service-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 2rem; }
+.service-grid article { border-top: 1px solid var(--line); padding-top: 1.3rem; }
+.service-grid h4 { font-size: 1rem; line-height: 1.5; font-weight: 600; margin: 0 0 .6rem; }
+.service-grid p { color: var(--muted); font-size: .94rem; margin-bottom: 0; }
 .contact-section { background: #e3f0ef; }
 .contact-inner { padding-block: 3.6rem; display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: 5rem; align-items: center; }
 .contact-inner h2 { margin-bottom: 1.15rem; }
@@ -100,7 +118,7 @@ h1 { font-size: clamp(3.1rem, 5.3vw, 4.5rem); line-height: 1.06; letter-spacing:
 .contact-details { border-left: 1px solid #bcd6d5; padding-left: 2.4rem; }
 .email { font-size: 1.05rem; overflow-wrap: anywhere; }
 .contact-details p { margin-block: 1rem; font-size: .94rem; color: #496566; }
-.contact-links { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: 1.5rem; font-size: .9rem; }
+.contact-links { margin-top: 1rem; display: flex; align-items: center; flex-wrap: wrap; gap: 1.5rem; font-size: .9rem; }
 .site-footer { display: flex; justify-content: flex-end; gap: 1.5rem; padding-block: 1.5rem; font-size: .875rem; color: var(--muted); }
 @media (min-width: 1440px) { .hero { padding-block: 5.5rem; } }
 @media (max-width: 1000px) {
@@ -119,9 +137,9 @@ h1 { font-size: clamp(3.1rem, 5.3vw, 4.5rem); line-height: 1.06; letter-spacing:
   main::after { right: 2px; }
   html { scroll-padding-top: 1.5rem; }
   .container { width: calc(100% - 2.5rem); }
-  .header-inner { min-height: 78px; gap: 1.2rem; }
+  .header-inner { min-height: 98px; gap: 1.2rem; padding-block: .8rem; }
   .site-header::after { height: 32px; background-size: 80px 32px; }
-  nav { gap: 1.15rem; }
+  nav { display: grid; grid-template-columns: repeat(3, max-content); width: 100%; justify-content: space-between; gap: .2rem 1rem; }
   nav a { font-size: .875rem; }
   .hero { grid-template-columns: 1fr; gap: 2.8rem; padding-block: 3.5rem; }
   h1 { font-size: clamp(3rem, 8.5vw, 4.4rem); }
@@ -142,6 +160,9 @@ h1 { font-size: clamp(3.1rem, 5.3vw, 4.5rem); line-height: 1.06; letter-spacing:
   .publication-year { font-size: 1.25rem; }
   .publication h3 { font-size: 1.3rem; }
   .cv-section { grid-template-columns: 1fr; gap: 2.3rem; }
+  .activity-entry { grid-template-columns: 1fr; gap: .55rem; }
+  .activity-date { flex-direction: row; align-items: center; gap: .8rem; padding-top: 0; }
+  .service-grid { grid-template-columns: 1fr; gap: 1.5rem; }
   .contact-inner { grid-template-columns: 1fr; gap: 2rem; padding-block: 3rem; }
   .contact-details { border-left: 0; border-top: 1px solid #bcd6d5; padding: 1.7rem 0 0; }
 }
@@ -166,7 +187,21 @@ h1 { font-size: clamp(3.1rem, 5.3vw, 4.5rem); line-height: 1.06; letter-spacing:
   h2 { font-size: 22pt; }
   .hero-lead { font-size: 14pt; }
   .section, .contact-inner { padding-block: 1.5rem; }
-  .publication, .cv-entry, .research-topic { break-inside: avoid; }
+  .publication, .cv-entry, .research-topic, .activity-entry, .service-grid article { break-inside: avoid; }
   .portrait-frame::before { display: none; }
   .publications-section, .contact-section { background: none; }
+}
+
+.social-icon { display: block; width: 1.25rem; height: 1.25rem; flex-shrink: 0; fill: currentColor; }
+.icon-link { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; }
+.contact-links .social-icon { color: var(--accent); }
+
+.postal-address { font-style: normal; font-size: .94rem; line-height: 1.8; margin-top: 1.1rem; color: #496566; }
+
+.cv-entry { display: grid; grid-template-columns: 80px minmax(0,1fr); gap: 1.15rem; }
+.cv-logo { display: flex; width: 80px; height: 80px; align-items: center; justify-content: center; margin-top: .2rem; }
+.cv-logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+@media (max-width: 760px) {
+  .cv-entry { grid-template-columns: 64px minmax(0,1fr); gap: .9rem; padding-left: 1.1rem; }
+  .cv-logo { width: 64px; height: 72px; }
 }

@@ -8,7 +8,7 @@ In this repository, open **Settings → Pages**. Select **Deploy from a branch**
 
 ## Update
 
-- `index.html`: introduction, research interests, selected publications, CV summary and contact information.
+- `index.html`: introduction, research interests, selected publications, talks, CV summary, teaching, supervision, academic service and contact information.
 - `styles.css`: layout, colours and responsive styles.
 - `fatemeh-moradi-kalarde.jpg`: portrait, from the existing PhIQuS profile.
 - `favicon.svg`: browser icon.
@@ -29,3 +29,26 @@ When a current CV PDF is supplied, add it to this repository and add a download 
 - Education and earlier research experience: the owner's previously supplied background, supplemented by https://hhri.honhai.com/en/events/661.
 
 This is a static website. It has no analytics, cookies, external font requests or JavaScript dependencies.
+
+## Icon credits
+
+Google Scholar and LinkedIn icons are from [Font Awesome Free 7.3.1](https://github.com/FortAwesome/Font-Awesome), copyright Fonticons, Inc., used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The original license notices are retained in the inline SVGs; their size and color follow this website’s styles.
+
+## Teaching, talks and service
+
+- Teaching, student supervision, Perimeter Institute and MTNS talks: the owner’s supplied October 2026 CV.
+- QIP 2027 accepted contributed talk: https://qipconference.org/2027/accepted-papers/
+- GdR TeQ (2026 edition, rescheduled to January 2027): https://gdrteq2026.sciencesconf.org/program/details
+- Bad Honnef invited talk and remote delivery: confirmed by the owner; event: https://indico.we-heraeus-stiftung.de/event/54/
+- Taiwan seminar: https://hhri.honhai.com/en/events/661
+- Group website management and Gaspard Monge website management/seminar organisation: confirmed by the owner.
+- PhD supervisor’s website: https://marcolivierrenou.com/
+
+## University logos
+
+- École Polytechnique: official web logo kit, https://www.polytechnique.edu/en/press-room/media-kit
+- KIT: official inline logo from https://www.kit.edu/english/
+- Sharif University of Technology: https://seeklogo.com/vector-logo/436666/sharif-university-of-technology
+
+Logos identify educational affiliations and retain their original colours and proportions.
+The institutional postal address was supplied by the owner.
