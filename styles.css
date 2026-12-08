@@ -12,7 +12,7 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 1rem; line-height: 1.7; -webkit-font-smoothing: antialiased; }
-main { position: relative; }
+main { position: relative; --section-inset: 40px; }
 main::before, main::after { content: ""; position: absolute; top: 0; bottom: 0; width: 32px; z-index: 1; background: url("persian-side.svg?v=2111efe8a03a") center top / 32px 80px repeat-y; opacity: .65; pointer-events: none; mask-image: linear-gradient(to bottom, transparent, #000 48px, #000 calc(100% - 48px), transparent); }
 main::before { left: 6px; }
 main::after { right: 6px; }
@@ -70,7 +70,7 @@ h1 { font-size: clamp(3.1rem, 5.3vw, 4.5rem); line-height: 1.06; letter-spacing:
 .mist { background: #99b2bb; }
 .research-topic h3 { max-width: 18rem; margin-bottom: .85rem; }
 .research-topic p { color: var(--muted); font-size: .97rem; margin-bottom: 0; }
-.publications-section { background: var(--soft); }
+.publications-section { --section-background: var(--soft); }
 .section-title-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; margin-bottom: 1.8rem; }
 .section-title-row > a { margin-bottom: .3rem; }
 .publication { display: grid; grid-template-columns: 90px minmax(0,1fr); gap: 1.5rem; border-top: 1px solid #ccdfde; padding-block: 1.4rem; }
@@ -105,14 +105,16 @@ h1 { font-size: clamp(3.1rem, 5.3vw, 4.5rem); line-height: 1.06; letter-spacing:
 .activity-entry p { color: var(--muted); font-size: .94rem; margin-bottom: .3rem; }
 .activity-entry p:last-child { margin-bottom: 0; }
 .activity-entry .activity-detail { color: #405354; }
-.teaching-section { background: var(--soft); }
+.teaching-section { --section-background: var(--soft); }
 .service-section { margin-top: 2.3rem; }
 .service-section > h3 { font-family: var(--serif); font-size: 1.8rem; font-weight: 400; margin-bottom: 1.3rem; }
 .service-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 2rem; }
 .service-grid article { border-top: 1px solid var(--line); padding-top: 1.3rem; }
 .service-grid h4 { font-size: 1rem; line-height: 1.5; font-weight: 600; margin: 0 0 .6rem; }
 .service-grid p { color: var(--muted); font-size: .94rem; margin-bottom: 0; }
-.contact-section { background: #e3f0ef; }
+.contact-section { --section-background: #e3f0ef; }
+/* Keep tinted panels inside the ornamental side borders. */
+.publications-section, .teaching-section, .contact-section { background: linear-gradient(to right, transparent var(--section-inset), var(--section-background) var(--section-inset), var(--section-background) calc(100% - var(--section-inset)), transparent calc(100% - var(--section-inset))); }
 .contact-inner { padding-block: 2.6rem; display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: 2.5rem; align-items: center; }
 .contact-inner h2 { margin-bottom: 1.15rem; }
 .contact-inner > div > p:last-child { color: #496566; max-width: 480px; margin-bottom: 0; }
@@ -123,6 +125,7 @@ h1 { font-size: clamp(3.1rem, 5.3vw, 4.5rem); line-height: 1.06; letter-spacing:
 .site-footer { display: flex; justify-content: flex-end; gap: 1.5rem; padding-block: 1.5rem; font-size: .875rem; color: var(--muted); }
 @media (min-width: 1440px) { .hero { padding-block: 3rem 2.5rem; } }
 @media (max-width: 1000px) {
+  main { --section-inset: 26px; }
   main::before, main::after { width: 20px; background-size: 20px 50px; }
   main::before { left: 4px; }
   main::after { right: 4px; }
@@ -133,6 +136,7 @@ h1 { font-size: clamp(3.1rem, 5.3vw, 4.5rem); line-height: 1.06; letter-spacing:
   .contact-details { padding-left: 1.5rem; }
 }
 @media (max-width: 760px) {
+  main { --section-inset: 16px; }
   main::before, main::after { width: 12px; background-size: 12px 30px; opacity: .5; }
   main::before { left: 2px; }
   main::after { right: 2px; }
@@ -190,7 +194,7 @@ h1 { font-size: clamp(3.1rem, 5.3vw, 4.5rem); line-height: 1.06; letter-spacing:
   .section, .contact-inner { padding-block: 1.5rem; }
   .publication, .cv-entry, .research-topic, .activity-entry, .service-grid article { break-inside: avoid; }
   .portrait-frame::before { display: none; }
-  .publications-section, .contact-section { background: none; }
+  .publications-section, .teaching-section, .contact-section { background: none; }
 }
 
 .social-icon { display: block; width: 1.25rem; height: 1.25rem; flex-shrink: 0; fill: currentColor; }
