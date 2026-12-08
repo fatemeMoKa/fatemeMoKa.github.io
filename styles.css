@@ -13,7 +13,7 @@
 html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 1rem; line-height: 1.7; -webkit-font-smoothing: antialiased; }
 main { position: relative; --section-inset: 40px; }
-main::before, main::after { content: ""; position: absolute; top: 0; bottom: 0; width: 32px; z-index: 1; background: url("persian-side.svg?v=f65e59faf6fa") center top / 32px 88px repeat-y; opacity: .8; pointer-events: none; mask-image: linear-gradient(to bottom, transparent, #000 48px, #000 calc(100% - 48px), transparent); }
+main::before, main::after { content: ""; position: absolute; top: 0; bottom: 0; width: 32px; z-index: 1; background: url("persian-side.svg?v=88e4fdf1faad") center top / 32px 96px repeat-y; opacity: .8; pointer-events: none; mask-image: linear-gradient(to bottom, transparent, #000 48px, #000 calc(100% - 48px), transparent); }
 main::before { left: 6px; }
 main::after { right: 6px; }
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .22em; }
@@ -31,7 +31,7 @@ h3 { font-size: 1.18rem; line-height: 1.45; font-weight: 600; }
 .skip-link:focus { transform: none; }
 .site-header { background: rgba(253,254,254,.96); }
 /* A quiet textile border nods to Persian ornament without sitting behind text. */
-.site-header::after { content: ""; display: block; height: 48px; background: url("persian-border.svg?v=263fff667b90") center / 122.18px 48px repeat-x; opacity: .95; pointer-events: none; mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent); }
+.site-header::after { content: ""; display: block; height: 48px; background: url("persian-border.svg?v=811c2251b0ef") center / 120px 48px repeat-x; opacity: .95; pointer-events: none; mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent); }
 .header-inner { min-height: 72px; display: flex; justify-content: flex-end; align-items: center; gap: 2rem; }
 nav { display: flex; gap: 2.15rem; align-items: center; }
 nav a { font-size: .94rem; text-decoration: none; padding-block: .4rem; }
@@ -112,6 +112,9 @@ h1 { font-size: clamp(3.1rem, 5.3vw, 4.5rem); line-height: 1.06; letter-spacing:
 .service-grid article { border-top: 1px solid var(--line); padding-top: 1.3rem; }
 .service-grid h4 { font-size: 1rem; line-height: 1.5; font-weight: 600; margin: 0 0 .6rem; }
 .service-grid p { color: var(--muted); font-size: .94rem; margin-bottom: 0; }
+.interests-section { padding-block: 2rem; }
+.interests-section h2 { font-size: clamp(1.8rem, 2.4vw, 2.2rem); margin-bottom: .65rem; }
+.interests-section p { color: var(--muted); margin: 0; }
 .contact-section { --section-background: #e3f0ef; }
 /* Keep tinted panels inside the ornamental side borders. */
 .publications-section, .teaching-section, .contact-section { background: linear-gradient(to right, transparent var(--section-inset), var(--section-background) var(--section-inset), var(--section-background) calc(100% - var(--section-inset)), transparent calc(100% - var(--section-inset))); }
@@ -126,7 +129,7 @@ h1 { font-size: clamp(3.1rem, 5.3vw, 4.5rem); line-height: 1.06; letter-spacing:
 @media (min-width: 1440px) { .hero { padding-block: 3rem 2.5rem; } }
 @media (max-width: 1000px) {
   main { --section-inset: 26px; }
-  main::before, main::after { width: 20px; background-size: 20px 55px; }
+  main::before, main::after { width: 20px; background-size: 20px 60px; }
   main::before { left: 4px; }
   main::after { right: 4px; }
   .container { width: calc(100% - 4rem); }
@@ -137,13 +140,13 @@ h1 { font-size: clamp(3.1rem, 5.3vw, 4.5rem); line-height: 1.06; letter-spacing:
 }
 @media (max-width: 760px) {
   main { --section-inset: 16px; }
-  main::before, main::after { width: 12px; background-size: 12px 33px; opacity: .75; }
+  main::before, main::after { width: 12px; background-size: 12px 36px; opacity: .75; }
   main::before { left: 2px; }
   main::after { right: 2px; }
   html { scroll-padding-top: 1.5rem; }
   .container { width: calc(100% - 2.5rem); }
   .header-inner { min-height: 98px; gap: 1.2rem; padding-block: .8rem; }
-  .site-header::after { height: 40px; background-size: 101.82px 40px; }
+  .site-header::after { height: 40px; background-size: 100px 40px; }
   nav { display: grid; grid-template-columns: repeat(3, max-content); width: 100%; justify-content: space-between; gap: .2rem 1rem; }
   nav a { font-size: .875rem; }
   .hero { grid-template-columns: 1fr; gap: 2rem; padding-block: 2.5rem; }

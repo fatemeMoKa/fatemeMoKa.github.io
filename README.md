@@ -8,11 +8,11 @@ In this repository, open **Settings → Pages**. Select **Deploy from a branch**
 
 ## Update
 
-- `index.html`: introduction, research interests, selected publications, talks, CV summary, teaching, supervision, academic service and contact information.
+- `index.html`: introduction, research interests, selected publications, talks, CV summary, teaching, supervision, academic service, interests beyond research and contact information.
 - `styles.css`: layout, colours and responsive styles.
 - `fatemeh-moradi-kalarde.jpg`: portrait, from the existing PhIQuS profile.
 - `favicon.svg`: browser icon.
-- `persian-border.svg`: original Persian boteh jegheh border with mirrored curled motifs and floral interiors, used beneath the navigation.
+- `persian-border.svg`: Persian boteh jegheh border with mirrored curled motifs and floral interiors, used beneath the navigation. The teal artwork was generated from the owner’s supplied shape reference and embedded with its proportions preserved.
 - `persian-side.svg`: alternating upright boteh motifs, used within the page margins and scaled down on smaller screens.
 
 When a current CV PDF is supplied, add it to this repository and add a download link to the CV section. No placeholder download is shown.
