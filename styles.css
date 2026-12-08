@@ -205,3 +205,9 @@ h1 { font-size: clamp(3.1rem, 5.3vw, 4.5rem); line-height: 1.06; letter-spacing:
   .cv-entry { grid-template-columns: 64px minmax(0,1fr); gap: .9rem; padding-left: 1.1rem; }
   .cv-logo { width: 64px; height: 72px; }
 }
+
+.profile-link { display: inline-flex; align-items: center; gap: .65rem; min-height: 48px; text-decoration: none; font-size: .94rem; }
+.profile-link:hover span { text-decoration: underline; }
+.profile-link .social-icon { width: 2rem; height: 2rem; }
+.scholar-link .social-icon { color: #4285f4; }
+.linkedin-link .social-icon { color: #0a66c2; }
