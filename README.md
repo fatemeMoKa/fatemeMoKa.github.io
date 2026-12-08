@@ -12,8 +12,7 @@ In this repository, open **Settings → Pages**. Select **Deploy from a branch**
 - `styles.css`: layout, colours and responsive styles.
 - `fatemeh-moradi-kalarde.jpg`: portrait, from the existing PhIQuS profile.
 - `favicon.svg`: browser icon.
-- `persian-border.svg`: Persian boteh jegheh border with mirrored curled motifs and floral interiors, used beneath the navigation. The teal artwork was generated from the owner’s supplied shape reference and embedded with its proportions preserved.
-- `persian-side.svg`: alternating upright boteh motifs, used within the page margins and scaled down on smaller screens.
+- `boteh-banner.webp`: a single burgundy Persian boteh banner generated from the owner’s supplied reference, retaining its traditional floral palette. There are no ornamental side borders.
 
 When a current CV PDF is supplied, add it to this repository and add a download link to the CV section. No placeholder download is shown.
 
